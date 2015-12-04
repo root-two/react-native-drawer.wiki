@@ -1,8 +1,7 @@
 While the Drawer is simple, but there are a lot of possible configurations! Share your recipes below, and if there is a popular setup feel free to release it as a standalone module.
 
-Material Design
+### Material Design
 ```js
-//Material Design Style Drawer
 <Drawer
   type="overlay"
   content={<ControlPanel />}
